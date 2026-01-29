@@ -1,0 +1,23 @@
+
+# Ignore AWS Keys
+
+*.pem
+
+*.key
+
+.env
+
+*.tfvars
+
+
+
+# Ignore Terraform system files (The huge files)
+
+.terraform/
+
+.terraform.lock.hcl
+
+*.tfstate
+
+*.tfstate.backup
+
